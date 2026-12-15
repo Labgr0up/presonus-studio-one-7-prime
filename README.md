@@ -75,3 +75,4 @@ Yes. Version 7 installs to a separate folder and uses its own Documents and sett
 Studio One, Prime, PreSonus, and Melodyne are trademarks or registered trademarks of their respective owners, including PreSonus Audio Electronics, Inc. and Celemony Software GmbH. Other product and company names mentioned belong to their respective holders.
 
 <!-- m:23f4c35a9f -->
+
